@@ -609,7 +609,7 @@ export const experience = {
   clients: "LG Electronics · LG Display",
   roles: [
     {
-      title: "Senior Manager, Digital Communications & Analytics",
+      title: "Senior Manager",
       period: "Jan 2025 – Mar 2025",
       highlights: [
         "Reallocated $25K in LinkedIn spend using regional cost-per-follower analysis, growing an LG Electronics CEO's new profile from 0 to 10K followers in 2 months",
@@ -617,7 +617,7 @@ export const experience = {
       ],
     },
     {
-      title: "Manager, Digital Communications & Analytics",
+      title: "Manager",
       period: "Jan 2023 – Dec 2024",
       highlights: [
         "Ran GIF vs. static creative A/B tests (GIFs drove ~2x CTR) and scaled the winner to 255K website visits",
@@ -627,7 +627,7 @@ export const experience = {
       ],
     },
     {
-      title: "Consultant, Digital Communications & Analytics",
+      title: "Consultant",
       period: "Sep 2021 – Dec 2022",
       highlights: [
         "Mined 10+ years of Google Analytics data to revive a dormant content series that sustained 10% of monthly page views at zero ad spend",
